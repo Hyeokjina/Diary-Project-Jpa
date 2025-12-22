@@ -7,7 +7,7 @@
 기존 Diary-Project-react 프로젝트의 프론트엔드 기능들을 REST API 구조로 재설계하여,
 회원 관리 및 일기 CRUD 기능을 제공합니다.
 
-프론트엔드 프로젝트: https://github.com/Hyeokjina/Diary-Project-react
+기존 프론트엔드 프로젝트: https://github.com/Hyeokjina/Diary-Project-react
 
 ---
 
