@@ -26,7 +26,7 @@
 
 ### 계층 아키텍처
 ```
-Controller (REST API 엔드포인트)
+Controller (REST API 요청 주소)
     ↓
 Service (비즈니스 로직)
     ↓
