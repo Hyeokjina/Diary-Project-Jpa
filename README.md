@@ -116,7 +116,7 @@ src/main/java/com/kh/board/
 - 일기 삭제
 
 ### 3. 데이터 최적화
-- 목록 조회: content 필드 null 처리
+- 목록 조회: content, createAt 필드 null 처리
 - 상세 조회: 전체 데이터 제공
 - Lazy Loading을 통한 성능 최적화
 
